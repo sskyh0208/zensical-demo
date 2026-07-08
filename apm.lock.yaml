@@ -1,0 +1,50 @@
+lockfile_version: '1'
+generated_at: '2026-07-08T02:17:37.881222+00:00'
+apm_version: 0.23.1
+dependencies:
+- repo_url: sskyh0208/ai-toolkit
+  name: ai-toolkit
+  host: github.com
+  resolved_commit: 3f3f38cccf6d9f71255b537f5e7bee7d829aec28
+  version: unknown
+  virtual_path: .apm/skills/zensical-authoring
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .claude/skills/zensical-authoring
+  - .claude/skills/zensical-authoring/SKILL.md
+  - .claude/skills/zensical-authoring/references/syntax-reference.md
+  deployed_file_hashes:
+    .claude/skills/zensical-authoring/SKILL.md: sha256:13aa954659f4d808843499a7da25eb65f96b9a3119da05b3faf271c82dcefa8e
+    .claude/skills/zensical-authoring/references/syntax-reference.md: sha256:03042a102e799f42bbaa94977accb84aedf4770efbf961d2d579d92bf3a2f5dc
+  content_hash: sha256:bf2895d83daed83f70b986ae5f3d5a8ff4876e56f1c3f486abf56fb467ee4911
+- repo_url: sskyh0208/ai-toolkit
+  name: ai-toolkit
+  host: github.com
+  resolved_commit: 3f3f38cccf6d9f71255b537f5e7bee7d829aec28
+  version: unknown
+  virtual_path: .apm/skills/zensical-config
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .claude/skills/zensical-config
+  - .claude/skills/zensical-config/SKILL.md
+  - .claude/skills/zensical-config/references/config-reference.md
+  deployed_file_hashes:
+    .claude/skills/zensical-config/SKILL.md: sha256:4320d293876176a883a1a10d4aac0f34109507e69eedecc005d1da6dbb7bf40b
+    .claude/skills/zensical-config/references/config-reference.md: sha256:b1d44583bd61d08dc0610eb955c64dce812864012b5fc1a09c00b1bede285c85
+  content_hash: sha256:0bdcaa3647eedc9342ff9f2b77681eeba3d1eac10113a06816b1064df84067c5
+- repo_url: sskyh0208/ai-toolkit
+  name: ai-toolkit
+  host: github.com
+  resolved_commit: 3f3f38cccf6d9f71255b537f5e7bee7d829aec28
+  version: unknown
+  virtual_path: .apm/skills/zensical-project
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .claude/skills/zensical-project
+  - .claude/skills/zensical-project/SKILL.md
+  deployed_file_hashes:
+    .claude/skills/zensical-project/SKILL.md: sha256:ee06b08ad2b5f1c90f8c210354d678c03a88889cb4dd9578c7f0a19e1ba3e5e8
+  content_hash: sha256:e4b5b456b9c3667beffca6634fe86530e5ddccfa9aaf208638953ffafb15a9cf

@@ -1,0 +1,24 @@
+{
+  "name": "Zensical Docs",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "postCreateCommand": "pip install --upgrade pip && pip install zensical",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "Zensical Preview",
+      "onAutoForward": "notify"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "yzhang.markdown-all-in-one",
+        "DavidAnson.vscode-markdownlint",
+        "tamasfe.even-better-toml"
+      ],
+      "settings": {
+        "files.trimTrailingWhitespace": true
+      }
+    }
+  }
+}

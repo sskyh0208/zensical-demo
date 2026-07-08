@@ -1,0 +1,14 @@
+name: 81_zensical-demo
+version: 1.0.0
+description: APM project for 81_zensical-demo
+author: ysasaki
+targets:
+- claude
+dependencies:
+  apm:
+  - sskyh0208/ai-toolkit/.apm/skills/zensical-authoring
+  - sskyh0208/ai-toolkit/.apm/skills/zensical-config
+  - sskyh0208/ai-toolkit/.apm/skills/zensical-project
+  mcp: []
+includes: auto
+scripts: {}
